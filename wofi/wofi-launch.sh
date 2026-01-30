@@ -1,0 +1,1 @@
+/home/power007/.config/wofi/wofi-launch-dark.sh

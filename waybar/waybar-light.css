@@ -1,0 +1,120 @@
+/* LIGHT MODE */
+
+@define-color bg    #1a1b26;
+@define-color fg    #F5F5F5;
+@define-color blk   #32344a;
+@define-color red   #942438;
+@define-color grn   #548123;
+@define-color ylw   #8f8300;
+@define-color blu   #234285;
+@define-color mag   #5f36aa;
+@define-color cyn   #0f6d7d;
+@define-color brblk #444b6a;
+@define-color white #ffffff;
+
+@keyframes urgent-blink {
+    0%   { background-color: #ff5555; color: #ffffff; }
+    50%  { background-color: #ffffff; color: #ff5555; }
+    100% { background-color: #ff5555; color: #ffffff; }
+}
+
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+window#waybar {
+    background-color: @fg;
+    color: @bg;
+}
+
+#workspaces button {
+    padding: 0 6px;
+    color: @cyn;
+    background: transparent;
+    border-radius: 0px;
+}
+
+#workspaces button.active {
+    color: @cyn;
+    border-bottom: 4px solid @mag;
+}
+
+#workspaces button.empty {
+    color: @brblk;
+}
+
+#workspaces button.empty.active {
+    color: @cyn;
+    border-bottom: 3px solid @mag;
+}
+
+#workspaces button.urgent {
+    animation: urgent-blink 3s infinite;
+    border-radius: 6px;
+    border: 1px solid #ff0000;
+}
+
+button:hover {
+    background: inherit;
+    box-shadow: inset 0 -3px #ffffff;
+}
+
+#clock,
+#battery,
+#cpu,
+#memory,
+#disk,
+#network,
+#tray,
+#custom-media,
+#pulseaudio,
+#window,
+#language {
+    padding: 0 8px;
+    color: @brblk;
+}
+
+#clock {
+    color: @cyn;
+}
+
+#battery {
+    color: @mag;
+    border-bottom: 4px solid @mag;
+}
+
+#disk {
+    color: @ylw;
+    border-bottom: 4px solid @ylw;
+}
+
+#memory {
+    color: @mag;
+    border-bottom: 4px solid @mag;
+}
+
+#cpu {
+    color: @grn;
+    border-bottom: 4px solid @grn;
+}
+
+#tray {
+    border-bottom: 4px solid @cyn;
+}
+
+#language {
+    color: @red;
+    border-bottom: 4px solid @red;
+}
+
+#custom-media {
+    color: @bg;
+}
+
+#pulseaudio {
+    color: @blu;
+    border-bottom: 4px solid @blu;
+}
+
