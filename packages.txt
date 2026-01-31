@@ -92,3 +92,4 @@ xdg-user-dirs
 yay-bin
 yay-bin-debug
 zip
+zram-generator
