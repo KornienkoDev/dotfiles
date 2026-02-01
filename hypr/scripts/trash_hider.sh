@@ -36,6 +36,7 @@ DESKTOP_FILES=(
     "java-java21-openjdk.desktop"
     "jconsole-java21-openjdk.desktop"
     "jshell-java21-openjdk.desktop"
+    "wiremix.desktop"
 )
 
 # Create destination directory if it doesn't exist
