@@ -19,6 +19,8 @@ kwriteconfig5 --file kritarc --group theme --key Theme $KVANTUM_THEME
 kwriteconfig5 --file katerc --group UiSettings --key ColorScheme $KVANTUM_THEME
 #KWrite
 kwriteconfig5 --file kwriterc --group UiSettings --key ColorScheme $KVANTUM_THEME
+#Dolphin
+kwriteconfig5 --file dolphinrc --group UiSettings --key ColorScheme $KVANTUM_THEME
 #Qt5ct
 sed -i '/^\[Appearance\]/,/^\[/{s/^icon_theme=.*/icon_theme=Colloid-Dark/}' ~/.config/qt5ct/qt5ct.conf
 #Qt6ct

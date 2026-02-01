@@ -5,12 +5,14 @@ kate/
 libreoffice/
 mozilla/
 obs-studio/
+qBittorrent/
 katerc
 kdenliverc
 kritadisplayrc
 kritarc
-krusaderrc
+dolphinrc
 kwriterc
+partitionmanagerrc
 QtProject.conf
 arkrc
 katevirc
