@@ -6,6 +6,9 @@ libreoffice/
 mozilla/
 obs-studio/
 qBittorrent/
+marktext/
+session/
+yay/
 katerc
 kdenliverc
 kritadisplayrc
@@ -13,6 +16,12 @@ kritarc
 dolphinrc
 kwriterc
 partitionmanagerrc
+kdeglobals
+gwenviewrc
+kiorc
+baloofileinformationrc
+kservicemenurc
+ktrashrc
 QtProject.conf
 arkrc
 katevirc
